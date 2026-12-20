@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Franco Gallardo, QA engineer</title>
+<meta name="claude:search" content="Bilingual English and Spanish portfolio of a QA engineer with banking and fintech experience. The page runs a live test suite on itself and lets visitors inject bugs to see them caught. Cobalt blue and yellow poster look with a white test panel, then areas of ownership, experience, a sample test case, tools and contact. Also a personal website, online resume or CV.">
+<meta name="description" content="QA engineer in banking and fintech who takes ownership, with product owner experience. Functional, API and integration testing. Argentina, remote.">
+<meta property="og:title" content="Franco Gallardo, QA engineer">
+<meta property="og:description" content="A portfolio that tests itself. Banking and fintech QA, with product owner experience.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0f1a);--ink:light-dark(#11131f,#eef0fa);--soft:light-dark(#4a4e63,#b3b8d0);--line:light-dark(#d3d6e4,#31364f);--blue:light-dark(#1f3df5,#1a31c9);--link:light-dark(#1f3df5,#9dadff);--panel:light-dark(#fff,#12152a);--hot:#ffe14d;--bad:light-dark(#b81414,#ff9a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2{font-stretch:112%;font-weight:700;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,44px);margin-bottom:clamp(24px,3vw,40px)}h3{font-size:20px;line-height:1.25}
+a{color:var(--link);text-underline-offset:3px}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px;box-shadow:0 0 0 6px #11131f}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--blue);color:#fff;padding-top:12px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin-bottom:clamp(28px,5vw,64px)}
+.top b{font-size:19px;font-stretch:112%}
+nav{display:flex;flex-wrap:wrap;gap:0 18px}nav a{color:#fff;min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
+#lang{background:none;border:1.5px solid #fff;color:#fff;border-radius:6px;min-height:44px;padding:0 14px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:center}
+h1{font-size:clamp(34px,4.6vw,52px)}
+.lead{font-size:18px;margin:20px 0 26px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{min-height:48px;display:flex;align-items:center;padding:0 18px;border-radius:6px;color:#fff;border:1.5px solid #fff;text-decoration:none;font-weight:600}
+.cta a:first-child{background:#fff;color:#1a31c9}
+.run{background:var(--panel);color:var(--ink);border-radius:10px;padding:20px;box-shadow:10px 10px 0 #0c1a80}
+.run h2{font-size:21px;margin:0 0 2px}.run p{color:var(--soft);font-size:15px}
+#sum{font-weight:700;color:var(--ink);font-size:16px;margin:12px 0 4px}#sum.f{color:var(--bad)}
+#tests{list-style:none;padding:0;min-height:20em}
+#tests li{display:grid;grid-template-columns:24px 1fr;padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
+#tests svg{width:15px;height:15px;margin-top:3px;fill:none;stroke:currentColor;stroke-width:2.5}
+#tests small{grid-column:2;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+#tests .f,#tests .f small{color:var(--bad)}#tests .f{font-weight:700}#tests .f small{font-weight:400}
+.bugs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.bugs button{min-height:44px;padding:0 13px;border-radius:6px;border:1.5px solid #11131f;background:var(--hot);color:#11131f;font-weight:600;font-size:15px}
+.bugs button[aria-pressed=true]{background:#11131f;color:#fff;border-color:#fff}
+@media(max-width:600px){nav{order:3;width:100%;justify-content:space-between;gap:0 10px;font-size:15px}}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="in">
+ <div class="top"><b>Franco Gallardo</b>
+  <nav><a href="#ownership" data-t="n2">Ownership</a><a href="#work" data-t="n1">Experience</a><a href="#tools" data-t="n3">Tools</a><a href="#contact" data-t="n4">Contact</a></nav>
+  <button id="lang" type="button">Español</button></div>
+ <div class="split">
+  <div>
+   <h1 data-t="h1">I take ownership of quality, from the user story to the release</h1>
+   <p class="lead" data-t="lead">QA engineer in banking and fintech since 2017. I have also owned a product backlog and run a cooperative's ERP, so I test with the business in mind and say early what could go wrong.</p>
+   <div class="cta"><a href="#contact" data-t="c1">Get in touch</a><a href="https://www.linkedin.com/in/francodamiangallardo/">LinkedIn</a></div>
+  </div>
+  <section class="run" aria-labelledby="rt">
+   <h2 id="rt" data-t="rt">This page is testing itself</h2>
+   <p data-t="rp">These checks run in your browser, on this page. Add a bug and see which one catches it.</p>
+   <p id="sum" aria-live="polite"></p>
+   <ul id="tests"></ul>
+   <div class="bugs">
+    <button type="button" id="b-contrast" data-bug="contrast" aria-pressed="false" data-t="b1">Fade the text</button>
+    <button type="button" id="b-text" data-bug="text" aria-pressed="false" data-t="b2">Lose a translation</button>
+    <button type="button" id="b-link" data-bug="link" aria-pressed="false" data-t="b3">Break a link</button>
+   </div>
+  </section>
+ </div>
+</div></header>
+<main>
+<style>
+.own{background:var(--hot);color:#11131f}
+.own .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,4vw,48px) clamp(32px,5vw,72px)}
+.own h3{font-size:clamp(23px,2.6vw,29px);font-stretch:108%;line-height:1.12;margin-bottom:10px}.own p{max-width:58ch}
+</style>
+<section class="band own" id="ownership"><div class="in">
+ <h2 data-t="ot">What I have been responsible for</h2>
+ <div class="two">
+  <div><h3 data-t="o1">A product's priorities</h3><p data-t="o1d">At Superdigital, Santander's digital wallet, I was product owner for issuance and cards. I set backlog priorities around what each of five Latin American countries needed, and led the stakeholder meetings where new features were designed.</p></div>
+  <div><h3 data-t="o2">The systems a business runs on</h3><p data-t="o2d">I put Odoo to work at the Le Jardinere cooperative: sales, purchasing, inventory, website, users and permissions. I keep it running and decide changes with the agency that builds them.</p></div>
+  <div><h3 data-t="o3">A team of seven</h3><p data-t="o3d">In my last five months at Banco Galicia I was the informal lead of a seven-person QA team, without the title. I also mentored its junior testers. Earlier, at Cencosud, I trained end users and wrote their manuals.</p></div>
+  <div><h3 data-t="o4">Quality while systems change</h3><p data-t="o4d">I tested through a core systems migration at a bank, where operations could not stop, and a move from PHP to Angular on a high-traffic US platform.</p></div>
+ </div>
+</div></section>
+<style>
+.job{display:grid;grid-template-columns:130px minmax(0,.8fr) minmax(0,1.5fr);gap:6px 28px;padding:22px 0;border-top:1.5px solid var(--ink)}
+.job .y{font-weight:600;font-variant-numeric:tabular-nums}.job span{color:var(--soft);display:block;font-size:16px}.job p{max-width:64ch}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in">
+ <h2 data-t="wt">Where I have worked</h2>
+ <div class="job"><div class="y" data-t="y1">2025 to today</div><div><h3>Hogarth (WPP)</h3><span data-t="r1">QA engineer, global consumer technology brand</span></div><p data-t="d1">Functional, regression, accessibility and localization testing of regional websites in more than six markets and four languages, on web, iPhone and iPad. I turn US user stories into coverage matrices and test cases, and work through defects in English every day with the global team.</p></div>
+ <div class="job"><div class="y" data-t="y7">2023 to today</div><div><h3>Cooperativa Le Jardinere</h3><span data-t="r7">Secretary, treasurer and head of systems, alongside my work in technology</span></div><p data-t="d7">Contracts, records and accounting support for an agroecological cooperative, plus the implementation and upkeep of its ERP, Odoo.</p></div>
+ <div class="job"><div class="y" data-t="y2">2022 to 2024</div><div><h3>Insight Global</h3><span data-t="r2">QA engineer, US market, remote</span></div><p data-t="d2">Integration and end-to-end testing of high-traffic web applications built on microservices: REST APIs, SQL databases and Kafka messages. Tests ran in the delivery pipeline with Jenkins, Cucumber and Ansible.</p></div>
+ <div class="job"><div class="y" data-t="y3">2022 to 2023</div><div><h3>Superdigital (Santander), via Adila</h3><span data-t="r3">Product owner, previously business analyst</span></div><p data-t="d3">Wrote user stories for web and mobile, then prioritized the issuance and cards backlog by what each country needed. Led stakeholder meetings to design new features with UX and a team based in Brazil.</p></div>
+ <div class="job"><div class="y" data-t="y4">2021 to 2022</div><div><h3>Ualá</h3><span data-t="r4">Functional analyst</span></div><p data-t="d4">Analyzed third-party specifications for the REST APIs that connect outside entities to the banking core, and validated them end to end with Postman and Oracle SQL.</p></div>
+ <div class="job"><div class="y" data-t="y5">2019 to 2021</div><div><h3>Banco Galicia, via IBM</h3><span data-t="r5">QA analyst, informal team lead in 2021</span></div><p data-t="d5">Integration, regression and performance testing of SAP Payment Engine, the core banking payments module. Verified home banking, mobile and ATM operations, tested services with SOAP UI and worked with batch processes in Control M.</p></div>
+ <div class="job"><div class="y" data-t="y6">2017 to 2019</div><div><h3>Cencosud, Tenaris, Banco Supervielle</h3><span data-t="r6">QA analyst</span></div><p data-t="d6">SAP SD and MM modules and Fiori apps on web and mobile, with test cases automated in CBTA. Performance testing with JMeter, core banking validation in Bantotal and support for internal and external audits.</p></div>
+</div></section>
+
+<style>
+.case{background:var(--blue);color:#fff}
+.case .split{align-items:start}.case p{max-width:60ch}
+.case dl{background:var(--panel);color:var(--ink);border-radius:10px;padding:8px 22px;box-shadow:10px 10px 0 #0c1a80}
+.case dl div{padding:16px 0;border-top:1px solid var(--line)}.case dl div:first-child{border:0}
+dt{font-weight:700}dd{margin-top:4px}
+</style>
+<section class="band case" id="sample"><div class="in split">
+ <div><h2 data-t="st">A test case anyone on the team can run</h2>
+ <p data-t="sp">Localization bugs hide in forms. A phone number that is valid in Buenos Aires gets rejected because the field was built for another country. This is how I write that check, so a developer, a product owner or a new tester reads it the same way.</p></div>
+ <dl>
+  <div><dt data-t="s1">What it verifies</dt><dd data-t="s1d">Form fields accept and validate the formats of the selected region: phone, postal code and address.</dd></div>
+  <div><dt data-t="s2">Steps</dt><dd data-t="s2d">Select a region. Fill in the form with valid data from that region and submit it. Repeat with data in the wrong format.</dd></div>
+  <div><dt data-t="s3">Passes when</dt><dd data-t="s3d">Local formats are accepted, and a wrong format shows a clear error message next to the field.</dd></div>
+  <div><dt data-t="s4">Also check</dt><dd data-t="s4d">Links lead to the same region's content, and the form can be completed with the keyboard alone.</dd></div>
+ </dl>
+</div></section>
+
+<style>
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 44px}
+.kit div{border-top:1.5px solid var(--ink);padding-top:14px}.kit p{margin-top:8px;color:var(--soft)}
+</style>
+<section class="band" id="tools"><div class="in">
+ <h2 data-t="tt">What I work with</h2>
+ <div class="kit">
+  <div><h3 data-t="k1">Testing</h3><p data-t="k1d">Functional, regression, integration, end-to-end, exploratory, localization, web and mobile.</p></div>
+  <div><h3 data-t="k2">APIs and data</h3><p data-t="k2d">Postman, SOAP UI, Kafka message checks, Oracle SQL, MongoDB, JMeter.</p></div>
+  <div><h3 data-t="k3">Automation</h3><p data-t="k3d">Java with Selenium, TestNG, JUnit and page objects. Cucumber, Jenkins and Ansible.</p></div>
+  <div><h3 data-t="k4">Business systems</h3><p data-t="k4d">SAP Payment Engine, SAP SD and MM, Bantotal, Control M. Odoo as ERP.</p></div>
+  <div><h3 data-t="k5">AI in my testing</h3><p data-t="k5d">I use Claude Code to bring AI-assisted automation into my testing work.</p></div>
+  <div><h3 data-t="k6">Product and team</h3><p data-t="k6d">Backlogs, user stories and acceptance criteria. Odoo, Jira, X-Ray, qTest, Azure DevOps, HP ALM. Scrum and Kanban.</p></div>
+ </div>
+ <h2 style="margin-top:clamp(48px,6vw,80px)" data-t="et">Training</h2>
+ <div class="kit">
+  <div><h3 data-t="e1">Fintech and Digital Banking</h3><p data-t="e1d">Executive program, UCA, 2021</p></div>
+  <div><h3>Scrum Master</h3><p>International Scrum Institute, 2021</p></div>
+  <div><h3 data-t="e3">Automation with Selenium</h3><p>Educación IT, 2020</p></div>
+  <div><h3 data-t="e4">Java programming</h3><p>Codo a Codo, 2017</p></div>
+  <div><h3 data-t="e5">Software testing</h3><p>Centro Universitario Vicente López, 2017</p></div>
+  <div><h3 data-t="e6">Public and International Relations</h3><p data-t="e6d">Bachelor's degree, UADE, 2016</p></div>
+ </div>
+</div></section>
+</main>
+<style>
+footer{background:var(--blue);color:#fff}footer a{color:#fff}
+.mail{display:inline-flex;align-items:center;min-height:44px;font-size:clamp(19px,3.4vw,34px);font-weight:700;overflow-wrap:anywhere;margin:18px 0}
+footer p{max-width:60ch}
+</style>
+<footer class="band" id="contact"><div class="in">
+ <h2 style="margin:0 0 14px" data-t="ft">Looking for a QA engineer?</h2>
+ <p data-t="fp">I am in Argentina and open to full-time remote roles. Native Spanish, advanced English, Argentine and EU citizenship.</p>
+ <a class="mail" href="mailto:francogallardo24@gmail.com">francogallardo24@gmail.com</a>
+ <p><a href="https://www.linkedin.com/in/francodamiangallardo/">linkedin.com/in/francodamiangallardo</a></p>
+</div></footer>
+<script>
+{
+const ES={n1:'Experiencia',n2:'Ownership',n3:'Herramientas',n4:'Contacto',
+h1:'Me hago cargo de la calidad, desde la historia de usuario hasta la entrega',
+lead:'QA engineer en banca y fintech desde 2017. También fui dueño de un backlog de producto y llevo el ERP de una cooperativa, así que pruebo pensando en el negocio y aviso temprano qué puede salir mal.',
+c1:'Escribime',rt:'Esta página se testea a sí misma',rp:'Estos chequeos corren en tu navegador, sobre esta página. Agregá un bug y mirá cuál lo detecta.',
+b1:'Aclarar el texto',b2:'Perder una traducción',b3:'Romper un enlace',
+ot:'De qué fui responsable',
+o1:'Las prioridades de un producto',o1d:'En Superdigital, la billetera digital de Santander, fui product owner de emisión (issuance) y tarjetas. Definí las prioridades del backlog según lo que necesitaba cada uno de cinco países de Latinoamérica, y lideré las reuniones donde se diseñaban las funcionalidades nuevas.',
+o2:'Los sistemas con los que funciona una organización',o2d:'Puse en marcha Odoo en la cooperativa Le Jardinere: ventas, compras, inventario, sitio web, usuarios y permisos. Lo mantengo y defino los cambios con la agencia que los desarrolla.',
+o3:'Un equipo de siete personas',o3d:'En mis últimos cinco meses en Banco Galicia lideré de manera informal un equipo de QA de siete personas, sin tener el cargo. También fui mentor de los testers junior. Antes, en Cencosud, capacité a usuarios finales y escribí sus manuales.',
+o4:'La calidad mientras los sistemas cambian',o4d:'Probé durante la migración de los sistemas centrales de un banco, donde la operación no podía parar, y en el paso de PHP a Angular de una plataforma de alto tráfico de EE. UU.',
+y7:'2023 a hoy',r7:'Secretario, tesorero y responsable de sistemas, en paralelo a mi trabajo en tecnología',d7:'Contratos, documentación y apoyo contable en una cooperativa agroecológica, además de la implementación y el mantenimiento de su ERP, Odoo.',
+wt:'Dónde trabajé',y1:'2025 a hoy',y2:'2022 a 2024',y3:'2022 a 2023',y4:'2021 a 2022',y5:'2019 a 2021',y6:'2017 a 2019',
+r1:'QA engineer, marca global de tecnología de consumo',d1:'Pruebas funcionales, de regresión, accesibilidad y localización de sitios regionales en más de seis mercados y cuatro idiomas, en web, iPhone y iPad. Convierto historias de usuario de EE. UU. en matrices de cobertura y casos de prueba, y trabajo los defectos en inglés todos los días con el equipo global.',
+r2:'QA engineer, mercado de EE. UU., remoto',d2:'Pruebas de integración y de punta a punta en aplicaciones web de alto tráfico basadas en microservicios: APIs REST, bases SQL y mensajes de Kafka. Las pruebas corrían en el pipeline de entrega con Jenkins, Cucumber y Ansible.',
+r3:'Product owner, antes business analyst',d3:'Escribí historias de usuario para web y mobile, y después prioricé el backlog de emisión y tarjetas según lo que necesitaba cada país. Lideré reuniones con interesados para diseñar funcionalidades nuevas con UX y un equipo en Brasil.',
+r4:'Analista funcional',d4:'Análisis de especificaciones de terceros para las APIs REST que conectan entidades externas con el core bancario, y validación de punta a punta con Postman y Oracle SQL.',
+r5:'Analista QA, líder informal del equipo en 2021',d5:'Pruebas de integración, regresión y performance de SAP Payment Engine, el módulo de pagos del core bancario. Verifiqué operaciones de home banking, mobile y cajeros, probé servicios con SOAP UI y trabajé con procesos batch en Control M.',
+r6:'Analista QA',d6:'Módulos SAP SD y MM y aplicaciones Fiori web y mobile, con casos de prueba automatizados en CBTA. Pruebas de performance con JMeter, validación de core bancario en Bantotal y soporte a auditorías internas y externas.',
+st:'Un caso de prueba que cualquiera del equipo puede ejecutar',sp:'Los bugs de localización se esconden en los formularios. Un teléfono válido en Buenos Aires se rechaza porque el campo se pensó para otro país. Así escribo ese chequeo, para que un desarrollador, un product owner o un tester nuevo lo lean igual.',
+s1:'Qué verifica',s1d:'Los campos del formulario aceptan y validan los formatos de la región elegida: teléfono, código postal y dirección.',
+s2:'Pasos',s2d:'Elegir una región. Completar el formulario con datos válidos de esa región y enviarlo. Repetir con datos en un formato incorrecto.',
+s3:'Pasa cuando',s3d:'Los formatos locales se aceptan, y un formato incorrecto muestra un mensaje de error claro junto al campo.',
+s4:'Revisar también',s4d:'Los enlaces llevan al contenido de la misma región, y el formulario se puede completar solo con el teclado.',
+tt:'Con qué trabajo',k1:'Testing',k1d:'Funcional, regresión, integración, punta a punta, exploratorio, localización, web y mobile.',
+k2:'APIs y datos',k2d:'Postman, SOAP UI, verificación de mensajes Kafka, Oracle SQL, MongoDB, JMeter.',
+k3:'Automatización',k3d:'Java con Selenium, TestNG, JUnit y page objects. Cucumber, Jenkins y Ansible.',
+k4:'Sistemas de negocio',k4d:'SAP Payment Engine, SAP SD y MM, Bantotal, Control M. Odoo como ERP.',
+k5:'IA en mi testing',k5d:'Uso Claude Code para incorporar automatización asistida por IA a mi trabajo de testing.',
+k6:'Producto y equipo',k6d:'Backlogs, historias de usuario y criterios de aceptación. Odoo, Jira, X-Ray, qTest, Azure DevOps, HP ALM. Scrum y Kanban.',
+et:'Formación',e1:'Fintech y Banca Digital',e1d:'Programa ejecutivo, UCA, 2021',e3:'Automatización con Selenium',e4:'Programación Java',e5:'Testing de software',e6:'Relaciones Públicas e Internacionales',e6d:'Licenciatura, UADE, 2016',
+ft:'¿Buscás un QA engineer?',fp:'Estoy en Argentina y abierto a puestos remotos full-time. Español nativo, inglés avanzado, ciudadanía argentina y de la Unión Europea.'};
+const $$=s=>[...document.querySelectorAll(s)],$=s=>document.querySelector(s);
+const EN={};$$('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
+const UI={en:{other:'Español',ok:(n,t)=>`${n} of ${t} checks passed`,tests:['Every text exists in both languages','Links inside the page lead somewhere','Text has enough contrast to read','Nothing overflows the screen sideways','Buttons and menu are easy to tap','Headings follow a logical order'],
+ missing:k=>`Missing text: "${k}"`,texts:n=>`${n} texts compared`,dead:h=>`${h} does not exist on the page`,links:n=>`${n} links followed`,con:(r,t)=>`Found ${r}:1, needs ${t}:1`,low:r=>`Lowest ratio found: ${r}:1`,over:(a,b)=>`Content is ${a}px wide, screen is ${b}px`,width:w=>`Measured at ${w}px wide`,small:(t,h)=>`"${t}" is ${h}px tall, needs 44px`,tap:n=>`${n} controls, all at least 44px tall`,head:t=>`Level skipped at "${t}"`,heads:n=>`${n} headings read in order`},
+es:{other:'English',ok:(n,t)=>`Pasaron ${n} de ${t} chequeos`,tests:['Todos los textos existen en los dos idiomas','Los enlaces internos llevan a algún lado','El texto tiene contraste suficiente para leerse','Nada se desborda hacia los costados','Los botones y el menú son fáciles de tocar','Los títulos siguen un orden lógico'],
+ missing:k=>`Falta el texto: "${k}"`,texts:n=>`${n} textos comparados`,dead:h=>`${h} no existe en la página`,links:n=>`${n} enlaces seguidos`,con:(r,t)=>`Tiene ${r}:1, necesita ${t}:1`,low:r=>`Contraste más bajo: ${r}:1`,over:(a,b)=>`El contenido mide ${a}px y la pantalla ${b}px`,width:w=>`Medido a ${w}px de ancho`,small:(t,h)=>`"${t}" mide ${h}px de alto, necesita 44px`,tap:n=>`${n} controles, todos de 44px de alto o más`,head:t=>`Nivel salteado en "${t}"`,heads:n=>`${n} títulos leídos en orden`}};
+let lang='en',bug='';
+const dict=()=>{const d={...(lang==='es'?ES:EN)};if(bug==='text')delete d.lead;return d};
+const rgb=s=>(s.match(/[\d.]+/g)||[]).map(Number);
+const lum=c=>{const[r,g,b]=c.map(v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b};
+const back=e=>{for(;e;e=e.parentElement){const c=rgb(getComputedStyle(e).backgroundColor);if(c.length===3||c[3]>0)return c.slice(0,3)}return[255,255,255]};
+const checks=[
+ u=>{const d=dict(),o=lang==='es'?EN:ES,k=[...new Set([...Object.keys(EN),...Object.keys(ES)])],m=k.find(x=>!d[x]||!o[x]);return m?[0,u.missing(m)]:[1,u.texts(k.length)]},
+ u=>{const l=$$('a[href^="#"]'),x=l.find(a=>!document.getElementById(a.getAttribute('href').slice(1)));return x?[0,u.dead(x.getAttribute('href'))]:[1,u.links(l.length)]},
+ u=>{let low=99,bad;for(const e of $$('body *:not(script):not(style)')){if(e.closest('#tests')||![...e.childNodes].some(n=>n.nodeType===3&&n.data.trim()))continue;
+   const s=getComputedStyle(e),a=lum(rgb(s.color).slice(0,3)),b=lum(back(e)),r=(Math.max(a,b)+.05)/(Math.min(a,b)+.05),px=parseFloat(s.fontSize),need=px>=24||(px>=18.66&&s.fontWeight>=700)?3:4.5;
+   if(r<need&&!bad)bad=[0,u.con(r.toFixed(1),need)];low=Math.min(low,r)}return bad||[1,u.low(low.toFixed(1))]},
+ u=>{const d=document.documentElement;return d.scrollWidth>d.clientWidth?[0,u.over(d.scrollWidth,d.clientWidth)]:[1,u.width(d.clientWidth)]},
+ u=>{const c=$$('button,nav a,.cta a,.mail'),x=c.find(e=>e.getBoundingClientRect().height<43.5);return x?[0,u.small(x.textContent,Math.round(x.getBoundingClientRect().height))]:[1,u.tap(c.length)]},
+ u=>{const h=$$('h1,h2,h3');let p=0;for(const e of h){const n=+e.tagName[1];if(n>p+1)return[0,u.head(e.textContent)];p=n}return[1,u.heads(h.length)]}];
+const run=()=>{const u=UI[lang],res=checks.map(c=>c(u)),n=res.filter(r=>r[0]).length;
+ $('#sum').textContent=u.ok(n,res.length);$('#sum').className=n<res.length?'f':'';
+ $('#tests').replaceChildren(...res.map(([ok,msg],i)=>{const li=document.createElement('li'),s=document.createElement('small'),t=document.createElement('span');li.className=ok?'':'f';
+  li.innerHTML=`<svg viewBox="0 0 16 16" role="img" aria-label="${ok?'OK':'Error'}"><path d="${ok?'M2 8.5l4 4 8-9':'M3 3l10 10M13 3L3 13'}"/></svg>`;t.textContent=u.tests[i];s.textContent=msg;li.append(t,s);return li}))};
+const paint=()=>{const d=dict();document.documentElement.lang=lang;$$('[data-t]').forEach(e=>e.textContent=d[e.dataset.t]||`{{${e.dataset.t}}}`);
+ $('#lang').textContent=UI[lang].other;$('#lang').lang=lang==='en'?'es':'en';
+ $('.lead').style.color=bug==='contrast'?'#4d66ff':'';$('nav a').setAttribute('href',bug==='link'?'#wrok':'#work');
+ $$('[data-bug]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bug===bug));run()};
+$$('[data-bug]').forEach(b=>b.addEventListener('click',()=>{bug=bug===b.dataset.bug?'':b.dataset.bug;paint()}));
+$('#lang').addEventListener('click',()=>{lang=lang==='en'?'es':'en';try{localStorage.lang=lang}catch{}paint()});
+const fromHash=()=>{const h=location.hash.slice(1);if(h==='es'||h==='en'){lang=h;paint();return true}};
+addEventListener('hashchange',fromHash);
+if(!fromHash()){let saved;try{saved=localStorage.lang}catch{}lang=saved==='es'||saved==='en'?saved:/^es/i.test(navigator.language)?'es':'en';paint()}
+let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(run,150)});
+document.fonts?.ready.then(run);
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',run);
+new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+}
+</script>
+</body>
+</html>
