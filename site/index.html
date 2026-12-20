@@ -4,52 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Franco Gallardo, QA engineer</title>
-<meta name="claude:search" content="Bilingual English and Spanish portfolio of a QA engineer with banking and fintech experience. The page runs a live test suite on itself and lets visitors inject bugs to see them caught. Cobalt blue and yellow poster look with a white test panel, then areas of ownership, experience, a sample test case, tools and contact. Also a personal website, online resume or CV.">
+<meta name="claude:search" content="Bilingual English and Spanish portfolio of a QA engineer with banking and fintech experience. The page runs a live test suite on itself and lets visitors inject bugs to see them caught. Clean light layout in white and green, with a test runner panel, then areas of ownership, experience, a sample test case, tools and contact. Also a personal website, online resume or CV.">
 <meta name="description" content="QA engineer in banking and fintech who takes ownership, with product owner experience. Functional, API and integration testing. Argentina, remote.">
 <meta property="og:title" content="Franco Gallardo, QA engineer">
 <meta property="og:description" content="A portfolio that tests itself. Banking and fintech QA, with product owner experience.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0f1a);--ink:light-dark(#11131f,#eef0fa);--soft:light-dark(#4a4e63,#b3b8d0);--line:light-dark(#d3d6e4,#31364f);--blue:light-dark(#1f3df5,#1a31c9);--link:light-dark(#1f3df5,#9dadff);--panel:light-dark(#fff,#12152a);--hot:#ffe14d;--bad:light-dark(#b81414,#ff9a8f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--alt:#f5f7f6;--ink:#1a1f26;--soft:#545b68;--line:#e2e5ea;--pass:#0b6b4c;--pass-bg:#e7f4ee;--bad:#b42318;--link:#0b6b4c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif}
-.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
-h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2{font-stretch:112%;font-weight:700;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,44px);margin-bottom:clamp(24px,3vw,40px)}h3{font-size:20px;line-height:1.25}
-a{color:var(--link);text-underline-offset:3px}button{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px;box-shadow:0 0 0 6px #11131f}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.band{padding:clamp(56px,8vw,104px) max(5vw,20px)}.in{max-width:1120px;margin:auto}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2{font-weight:700;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(34px,4.4vw,50px)}
+h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:clamp(24px,3vw,36px)}
+h3{font-size:20px;line-height:1.3;font-weight:700}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1.5px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* header */
+.hero{padding-top:14px;border-bottom:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin-bottom:clamp(40px,6vw,80px)}
+.top b{font-size:19px}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{color:var(--ink);min-height:44px;display:flex;align-items:center;text-decoration:none;font-size:17px}
+nav a:hover{color:var(--pass);text-decoration:underline}
+#lang{background:#fff;border:1.5px solid var(--line);color:var(--ink);border-radius:8px;min-height:44px;padding:0 14px}
+#lang:hover{border-color:var(--ink)}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.lead{font-size:20px;color:var(--soft);margin:22px 0 30px;max-width:36em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{min-height:48px;display:flex;align-items:center;padding:0 20px;border-radius:8px;color:var(--ink);border:1.5px solid var(--line);text-decoration:none;font-weight:700}
+.cta a:hover{border-color:var(--ink)}
+.cta a:first-child{background:var(--pass);border-color:var(--pass);color:#fff}
+.cta a:first-child:hover{background:#08573d}
+
+/* self test panel: the one bold element */
+.run{background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(16,40,30,.35)}
+.run h2{font-size:21px;margin:0 0 4px}.run p{color:var(--soft);font-size:16px}
+#sum{font-weight:700;color:var(--pass);font-size:17px;margin:16px 0 6px;display:flex;align-items:center;gap:8px}
+#sum::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+#sum.f{color:var(--bad)}
+#tests{list-style:none;padding:0;min-height:20em}
+#tests li{display:grid;grid-template-columns:26px 1fr;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.4}
+#tests svg{width:16px;height:16px;margin-top:3px;fill:none;stroke:var(--pass);stroke-width:2.6}
+#tests small{grid-column:2;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+#tests .f,#tests .f small{color:var(--bad)}#tests .f svg{stroke:var(--bad)}#tests .f{font-weight:700}#tests .f small{font-weight:400}
+.bugs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.bugs button{min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--alt);color:var(--ink);font-weight:700;font-size:15px}
+.bugs button:hover{border-color:var(--bad);color:var(--bad)}
+.bugs button[aria-pressed=true]{background:var(--bad);color:#fff;border-color:var(--bad)}
+.src{margin-top:14px;font-size:15px}
+
+/* ownership */
+.own{background:var(--alt)}
+.own .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,4vw,48px) clamp(40px,6vw,80px)}
+.own h3{font-size:22px;margin-bottom:8px;padding-left:16px;border-left:3px solid var(--pass)}
+.own p{max-width:58ch;color:var(--soft);padding-left:19px}
+
+/* experience timeline */
+.job{display:grid;grid-template-columns:140px minmax(0,.85fr) minmax(0,1.4fr);gap:6px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job .y{font-weight:700;color:var(--pass);font-variant-numeric:tabular-nums}
+.job span{color:var(--soft);display:block;font-size:16px;margin-top:2px}
+.job p{max-width:64ch;color:var(--soft)}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+
+/* test case */
+.case{background:var(--alt)}
+.case .split{align-items:start}.case .split>div:first-child>p{max-width:56ch;color:var(--soft)}
+dt{font-weight:700}dd{margin:4px 0 0}
+.tc{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:22px 24px;font-size:16px;line-height:1.5}
+.tc-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tc-id{font:700 14px/1 ui-monospace,"SF Mono",Menlo,monospace;color:var(--soft)}
+.tc-st{font-weight:700;font-size:14px;color:var(--bad);background:#fdecea;border-radius:99px;padding:3px 12px}
+.tc-title{font-weight:700;font-size:19px;line-height:1.35;margin:12px 0 10px}
+.tc-acc details{border-top:1px solid var(--line)}
+.tc-acc summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;color:var(--ink)}
+.tc-acc summary:hover,.tc-acc details[open]>summary{color:var(--pass)}
+.tc-acc summary::-webkit-details-marker{display:none}
+.tc-acc summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-5px 4px 0 0;flex:none;transition:transform .2s}
+.tc-acc details[open]>summary::after{transform:rotate(-135deg);margin-top:5px}
+.tc-in{margin:0 0 16px;padding:14px 16px;border-radius:10px;background:var(--pass-bg);color:var(--ink)}
+.tc-lbl{font-size:15px;color:var(--soft);font-weight:700;margin:20px 0 6px}
+.tc-steps{margin:0 0 16px;padding:14px 16px 14px 36px}.tc-steps li{padding:4px 0}.tc-exp{display:block;color:#3f4652}
+
+/* tools and training */
+.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 48px}
+.kit div{border-top:1px solid var(--line);padding-top:16px}.kit p{margin-top:6px;color:var(--soft)}
+
+/* contact */
+footer{background:var(--pass-bg);color:var(--ink)}footer a{color:var(--pass)}
+.mail{display:inline-flex;align-items:center;min-height:44px;font-size:clamp(20px,3.2vw,32px);font-weight:700;overflow-wrap:anywhere;margin:20px 0}
+footer p{max-width:60ch;color:var(--soft)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 24px}
+@media(max-width:600px){nav{order:3;width:100%;gap:0 16px}nav a{font-size:15px}}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<style>
-.hero{background:var(--blue);color:#fff;padding-top:12px}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;margin-bottom:clamp(28px,5vw,64px)}
-.top b{font-size:19px;font-stretch:112%}
-nav{display:flex;flex-wrap:wrap;gap:0 18px}nav a{color:#fff;min-height:44px;display:flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
-#lang{background:none;border:1.5px solid #fff;color:#fff;border-radius:6px;min-height:44px;padding:0 14px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:center}
-h1{font-size:clamp(34px,4.6vw,52px)}
-.lead{font-size:18px;margin:20px 0 26px;max-width:34em}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.cta a{min-height:48px;display:flex;align-items:center;padding:0 18px;border-radius:6px;color:#fff;border:1.5px solid #fff;text-decoration:none;font-weight:600}
-.cta a:first-child{background:#fff;color:#1a31c9}
-.run{background:var(--panel);color:var(--ink);border-radius:10px;padding:20px;box-shadow:10px 10px 0 #0c1a80}
-.run h2{font-size:21px;margin:0 0 2px}.run p{color:var(--soft);font-size:15px}
-#sum{font-weight:700;color:var(--ink);font-size:16px;margin:12px 0 4px}#sum.f{color:var(--bad)}
-#tests{list-style:none;padding:0;min-height:20em}
-#tests li{display:grid;grid-template-columns:24px 1fr;padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
-#tests svg{width:15px;height:15px;margin-top:3px;fill:none;stroke:currentColor;stroke-width:2.5}
-#tests small{grid-column:2;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
-#tests .f,#tests .f small{color:var(--bad)}#tests .f{font-weight:700}#tests .f small{font-weight:400}
-.bugs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.bugs button{min-height:44px;padding:0 13px;border-radius:6px;border:1.5px solid #11131f;background:var(--hot);color:#11131f;font-weight:600;font-size:15px}
-.bugs button[aria-pressed=true]{background:#11131f;color:#fff;border-color:#fff}
-@media(max-width:600px){nav{order:3;width:100%;justify-content:space-between;gap:0 10px;font-size:15px}}
-@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
-</style>
 <header class="band hero"><div class="in">
  <div class="top"><b>Franco Gallardo</b>
   <nav><a href="#ownership" data-t="n2">Ownership</a><a href="#work" data-t="n1">Experience</a><a href="#tools" data-t="n3">Tools</a><a href="#contact" data-t="n4">Contact</a></nav>
@@ -58,7 +114,7 @@ h1{font-size:clamp(34px,4.6vw,52px)}
   <div>
    <h1 data-t="h1">I take ownership of quality, from the user story to the release</h1>
    <p class="lead" data-t="lead">QA engineer in banking and fintech since 2017. I have also owned a product backlog and run a cooperative's ERP, so I test with the business in mind and say early what could go wrong.</p>
-   <div class="cta"><a href="#contact" data-t="c1">Get in touch</a><a href="https://www.linkedin.com/in/francodamiangallardo/">LinkedIn</a></div>
+   <div class="cta"><a href="#contact" data-t="c1">Get in touch</a><a href="https://www.linkedin.com/in/francodamiangallardo/">LinkedIn</a><a href="https://github.com/francoco24/portfolio-tests">GitHub</a></div>
   </div>
   <section class="run" aria-labelledby="rt">
    <h2 id="rt" data-t="rt">This page is testing itself</h2>
@@ -70,15 +126,11 @@ h1{font-size:clamp(34px,4.6vw,52px)}
     <button type="button" id="b-text" data-bug="text" aria-pressed="false" data-t="b2">Lose a translation</button>
     <button type="button" id="b-link" data-bug="link" aria-pressed="false" data-t="b3">Break a link</button>
    </div>
+   <p class="src"><a href="https://github.com/francoco24/portfolio-tests" data-t="src">See the Selenium suite that tests this page</a></p>
   </section>
  </div>
 </div></header>
 <main>
-<style>
-.own{background:var(--hot);color:#11131f}
-.own .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,4vw,48px) clamp(32px,5vw,72px)}
-.own h3{font-size:clamp(23px,2.6vw,29px);font-stretch:108%;line-height:1.12;margin-bottom:10px}.own p{max-width:58ch}
-</style>
 <section class="band own" id="ownership"><div class="in">
  <h2 data-t="ot">What I have been responsible for</h2>
  <div class="two">
@@ -88,11 +140,6 @@ h1{font-size:clamp(34px,4.6vw,52px)}
   <div><h3 data-t="o4">Quality while systems change</h3><p data-t="o4d">I tested through a core systems migration at a bank, where operations could not stop, and a move from PHP to Angular on a high-traffic US platform.</p></div>
  </div>
 </div></section>
-<style>
-.job{display:grid;grid-template-columns:130px minmax(0,.8fr) minmax(0,1.5fr);gap:6px 28px;padding:22px 0;border-top:1.5px solid var(--ink)}
-.job .y{font-weight:600;font-variant-numeric:tabular-nums}.job span{color:var(--soft);display:block;font-size:16px}.job p{max-width:64ch}
-@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band" id="work"><div class="in">
  <h2 data-t="wt">Where I have worked</h2>
  <div class="job"><div class="y" data-t="y1">2025 to today</div><div><h3>Hogarth (WPP)</h3><span data-t="r1">QA engineer, global consumer technology brand</span></div><p data-t="d1">Functional, regression, accessibility and localization testing of regional websites in more than six markets and four languages, on web, iPhone and iPad. I turn US user stories into coverage matrices and test cases, and work through defects in English every day with the global team.</p></div>
@@ -104,28 +151,6 @@ h1{font-size:clamp(34px,4.6vw,52px)}
  <div class="job"><div class="y" data-t="y6">2017 to 2019</div><div><h3>Cencosud, Tenaris, Banco Supervielle</h3><span data-t="r6">QA analyst</span></div><p data-t="d6">SAP SD and MM modules and Fiori apps on web and mobile, with test cases automated in CBTA. Performance testing with JMeter, core banking validation in Bantotal and support for internal and external audits.</p></div>
 </div></section>
 
-<style>
-.case{background:var(--blue);color:#fff}
-.case .split{align-items:start}.case p{max-width:60ch}
-.case dl{background:var(--panel);color:var(--ink);border-radius:10px;padding:8px 22px;box-shadow:10px 10px 0 #0c1a80}
-.case dl div{padding:16px 0;border-top:1px solid var(--line)}.case dl div:first-child{border:0}
-dt{font-weight:700}dd{margin-top:4px;margin-left:0}
-.tc{background:var(--panel);color:var(--ink);border-radius:10px;padding:20px 22px;box-shadow:10px 10px 0 #0c1a80;font-size:15px;line-height:1.45}
-.tc-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.tc-id{font:700 13px/1 ui-monospace,Menlo,monospace;color:var(--soft)}
-.tc-st{font-weight:700;font-size:13px;color:var(--bad);border:1.5px solid var(--bad);border-radius:99px;padding:2px 10px}
-.tc-title{font-weight:700;font-size:18px;line-height:1.3;margin:10px 0 8px}
-.tc-acc details{border-top:1px solid var(--line)}
-.tc-acc summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
-.tc-acc summary::-webkit-details-marker{display:none}
-.tc-acc summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-5px 4px 0 0;flex:none;transition:transform .2s}
-.tc-acc details[open]>summary::after{transform:rotate(-135deg);margin-top:5px}
-.tc-acc summary:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-.tc-in{margin:0 0 14px;padding:12px 14px;border-radius:8px;background:light-dark(#eef1ff,#1c2246);color:var(--ink)}
-.tc-acc summary{color:var(--link)}
-.tc-lbl{font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em;font-weight:700;margin:18px 0 6px}
-.tc-steps{margin:0 0 14px;padding:12px 14px 12px 34px}.tc-steps li{padding:4px 0}.tc-exp{display:block;color:var(--soft)}
-</style>
 <section class="band case" id="sample"><div class="in split">
  <div><h2 data-t="st">A test case anyone on the team can run</h2>
  <p data-t="sp">Localization bugs hide in forms. A phone number that is valid in Buenos Aires gets rejected because the field was built for another country. This is how I write that check, so a developer, a product owner or a new tester reads it the same way.</p></div>
@@ -149,10 +174,6 @@ dt{font-weight:700}dd{margin-top:4px;margin-left:0}
  </div></div>
 </div></section>
 
-<style>
-.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 44px}
-.kit div{border-top:1.5px solid var(--ink);padding-top:14px}.kit p{margin-top:8px;color:var(--soft)}
-</style>
 <section class="band" id="tools"><div class="in">
  <h2 data-t="tt">What I work with</h2>
  <div class="kit">
@@ -174,23 +195,18 @@ dt{font-weight:700}dd{margin-top:4px;margin-left:0}
  </div>
 </div></section>
 </main>
-<style>
-footer{background:var(--blue);color:#fff}footer a{color:#fff}
-.mail{display:inline-flex;align-items:center;min-height:44px;font-size:clamp(19px,3.4vw,34px);font-weight:700;overflow-wrap:anywhere;margin:18px 0}
-footer p{max-width:60ch}
-</style>
 <footer class="band" id="contact"><div class="in">
  <h2 style="margin:0 0 14px" data-t="ft">Looking for a QA engineer?</h2>
  <p data-t="fp">I am in Argentina and open to full-time remote roles. Native Spanish, advanced English, Argentine and EU citizenship.</p>
  <a class="mail" href="mailto:francogallardo24@gmail.com">francogallardo24@gmail.com</a>
- <p><a href="https://www.linkedin.com/in/francodamiangallardo/">linkedin.com/in/francodamiangallardo</a></p>
+ <p class="links"><a href="https://www.linkedin.com/in/francodamiangallardo/">linkedin.com/in/francodamiangallardo</a><a href="https://github.com/francoco24">github.com/francoco24</a></p>
 </div></footer>
 <script>
 {
 const ES={n1:'Experiencia',n2:'Ownership',n3:'Herramientas',n4:'Contacto',
 h1:'Me hago cargo de la calidad, desde la historia de usuario hasta la entrega',
 lead:'QA engineer en banca y fintech desde 2017. También fui dueño de un backlog de producto y llevo el ERP de una cooperativa, así que pruebo pensando en el negocio y aviso temprano qué puede salir mal.',
-c1:'Escribime',rt:'Esta página se testea a sí misma',rp:'Estos chequeos corren en tu navegador, sobre esta página. Agregá un bug y mirá cuál lo detecta.',
+c1:'Escribime',src:'Ver la suite de Selenium que testea esta página',rt:'Esta página se testea a sí misma',rp:'Estos chequeos corren en tu navegador, sobre esta página. Agregá un bug y mirá cuál lo detecta.',
 b1:'Aclarar el texto',b2:'Perder una traducción',b3:'Romper un enlace',
 ot:'De qué fui responsable',
 o1:'Las prioridades de un producto',o1d:'En Superdigital, la billetera digital de Santander, fui product owner de emisión (issuance) y tarjetas. Definí las prioridades del backlog según lo que necesitaba cada uno de cinco países de Latinoamérica, y lideré las reuniones donde se diseñaban las funcionalidades nuevas.',
@@ -275,7 +291,7 @@ const run=()=>{const u=UI[lang],res=checks.map(c=>c(u)),n=res.filter(r=>r[0]).le
   li.innerHTML=`<svg viewBox="0 0 16 16" role="img" aria-label="${ok?'OK':'Error'}"><path d="${ok?'M2 8.5l4 4 8-9':'M3 3l10 10M13 3L3 13'}"/></svg>`;t.textContent=u.tests[i];s.textContent=msg;li.append(t,s);return li}))};
 const paint=()=>{const d=dict();document.documentElement.lang=lang;$$('[data-t]').forEach(e=>e.textContent=d[e.dataset.t]||`{{${e.dataset.t}}}`);
  $('#lang').textContent=UI[lang].other;$('#lang').lang=lang==='en'?'es':'en';
- $('.lead').style.color=bug==='contrast'?'#4d66ff':'';$('nav a').setAttribute('href',bug==='link'?'#wrok':'#work');
+ $('.lead').style.color=bug==='contrast'?'#c4c8d0':'';$('nav a').setAttribute('href',bug==='link'?'#wrok':'#work');
  $$('[data-bug]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bug===bug));run()};
 $$('[data-bug]').forEach(b=>b.addEventListener('click',()=>{bug=bug===b.dataset.bug?'':b.dataset.bug;paint()}));
 $('#lang').addEventListener('click',()=>{lang=lang==='en'?'es':'en';try{localStorage.lang=lang}catch{}paint()});
