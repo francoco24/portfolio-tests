@@ -111,17 +111,19 @@ h1{font-size:clamp(34px,4.6vw,52px)}
 .case dl div{padding:16px 0;border-top:1px solid var(--line)}.case dl div:first-child{border:0}
 dt{font-weight:700}dd{margin-top:4px;margin-left:0}
 .tc{background:var(--panel);color:var(--ink);border-radius:10px;padding:20px 22px;box-shadow:10px 10px 0 #0c1a80;font-size:15px;line-height:1.45}
-.case .tc dl{background:none;box-shadow:none;padding:0;border-radius:0}
 .tc-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .tc-id{font:700 13px/1 ui-monospace,Menlo,monospace;color:var(--soft)}
 .tc-st{font-weight:700;font-size:13px;color:var(--bad);border:1.5px solid var(--bad);border-radius:99px;padding:2px 10px}
-.tc-title{font-weight:700;font-size:18px;line-height:1.3;margin:10px 0 12px}
-.case .tc-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px 16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
-.case .tc-meta div{padding:0;border:0}.tc-meta dt{font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}.tc-meta dd{margin:2px 0 0}
-.case .tc-body div{padding:10px 0}
-.tc-lbl{font-weight:700;margin:12px 0 4px}
-.tc-steps{margin:0;padding-left:22px}.tc-steps li{padding:6px 0}.tc-exp{display:block;color:var(--soft)}
-.case .tc-run{border-top:1px solid var(--line)}
+.tc-title{font-weight:700;font-size:18px;line-height:1.3;margin:10px 0 8px}
+.tc-acc details{border-top:1px solid var(--line)}
+.tc-acc summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
+.tc-acc summary::-webkit-details-marker{display:none}
+.tc-acc summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-5px 4px 0 0;flex:none;transition:transform .2s}
+.tc-acc details[open]>summary::after{transform:rotate(-135deg);margin-top:5px}
+.tc-acc summary:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.tc-in{padding:0 0 14px}
+.tc-lbl{font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em;font-weight:700;margin:18px 0 6px}
+.tc-steps{margin:0;padding-left:22px}.tc-steps li{padding:4px 0}.tc-exp{display:block;color:var(--soft)}
 </style>
 <section class="band case" id="sample"><div class="in split">
  <div><h2 data-t="st">A test case anyone on the team can run</h2>
@@ -129,17 +131,21 @@ dt{font-weight:700}dd{margin-top:4px;margin-left:0}
  <div class="tc">
  <div class="tc-head"><span class="tc-id">TC-LOC-AR-014</span><span class="tc-st" data-t="cst">Failed</span></div>
  <p class="tc-title" data-t="cti">Contact form validates Argentine phone, postal code and address</p>
- <dl class="tc-meta"><div><dt data-t="cpr">Priority</dt><dd data-t="cprv">High</dd></div><div><dt data-t="cty">Type</dt><dd data-t="ctyv">Functional, localization</dd></div><div><dt data-t="ctq">Technique</dt><dd data-t="ctqv">Equivalence partitioning</dd></div><div><dt data-t="ctr">Traceability</dt><dd data-t="ctrv">US-231, acceptance criteria 1 to 3</dd></div><div><dt data-t="cen">Environment</dt><dd data-t="cenv">Staging, Chrome on macOS and Safari on iPhone</dd></div></dl>
- <dl class="tc-body"><div><dt data-t="cob">Objective</dt><dd data-t="cobv">Check that the contact form accepts Argentine phone, postal code and address formats, and rejects wrong ones with a clear message.</dd></div><div><dt data-t="cpc">Preconditions</dt><dd data-t="cpcv">The "Argentina (es-AR)" region is available. User is not signed in.</dd></div><div><dt data-t="ctd">Test data</dt><dd data-t="ctdv">Valid: phone +54 9 11 2345-6789, postal code C1425 and 1425. Invalid: phone 12-34, postal code 99999999.</dd></div></dl>
- <p class="tc-lbl" data-t="csp">Steps and expected results</p><ol class="tc-steps">
- <li><span data-t="cs1">Select the Argentina region and open the contact form.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce1">The form is shown in Argentine Spanish, with local field labels.</span></span></li>
- <li><span data-t="cs2">Fill in the form with the valid data and submit it.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce2">The form is sent and a confirmation appears.</span></span></li>
- <li><span data-t="cs3">Repeat with the invalid phone and postal code.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce3">Sending is blocked and each field shows a clear error next to it.</span></span></li>
- <li><span data-t="cs4">Fill in and submit the form using only the keyboard.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce4">Tab reaches every field and the button, in visual order.</span></span></li>
- </ol>
- <dl class="tc-body"><div><dt data-t="cpo">Postconditions</dt><dd data-t="cpov">Delete the test submissions.</dd></div></dl>
- <p class="tc-lbl" data-t="crn">Execution, run 1</p><dl class="tc-body tc-run"><div><dt data-t="car">Actual result</dt><dd data-t="carv">Step 2 failed: the form rejects +54 9 11 2345-6789 with "Invalid number". Steps 1, 3 and 4 passed.</dd></div><div><dt data-t="cdf">Defect</dt><dd data-t="cdfv">BUG-087. Severity: high, customers in Argentina cannot send the form. Priority: high.</dd></div></dl>
- </div>
+ <div class="tc-acc">
+ <details name="tc"><summary><span data-t="cpr">Priority</span></summary><div class="tc-in" data-t="cprv">High</div></details>
+ <details name="tc"><summary><span data-t="cty">Type</span></summary><div class="tc-in" data-t="ctyv">Functional, localization</div></details>
+ <details name="tc"><summary><span data-t="ctq">Technique</span></summary><div class="tc-in" data-t="ctqv">Equivalence partitioning</div></details>
+ <details name="tc"><summary><span data-t="ctr">Traceability</span></summary><div class="tc-in" data-t="ctrv">US-231, acceptance criteria 1 to 3</div></details>
+ <details name="tc"><summary><span data-t="cen">Environment</span></summary><div class="tc-in" data-t="cenv">Staging, Chrome on macOS and Safari on iPhone</div></details>
+ <details name="tc"><summary><span data-t="cob">Objective</span></summary><div class="tc-in" data-t="cobv">Check that the contact form accepts Argentine phone, postal code and address formats, and rejects wrong ones with a clear message.</div></details>
+ <details name="tc"><summary><span data-t="cpc">Preconditions</span></summary><div class="tc-in" data-t="cpcv">The "Argentina (es-AR)" region is available. User is not signed in.</div></details>
+ <details name="tc"><summary><span data-t="ctd">Test data</span></summary><div class="tc-in" data-t="ctdv">Valid: phone +54 9 11 2345-6789, postal code C1425 and 1425. Invalid: phone 12-34, postal code 99999999.</div></details>
+ <details name="tc"><summary><span data-t="csp">Steps and expected results</span></summary><ol class="tc-in tc-steps"><li><span data-t="cs1">Select the Argentina region and open the contact form.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce1">The form is shown in Argentine Spanish, with local field labels.</span></span></li><li><span data-t="cs2">Fill in the form with the valid data and submit it.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce2">The form is sent and a confirmation appears.</span></span></li><li><span data-t="cs3">Repeat with the invalid phone and postal code.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce3">Sending is blocked and each field shows a clear error next to it.</span></span></li><li><span data-t="cs4">Fill in and submit the form using only the keyboard.</span><span class="tc-exp"><b data-t="cex">Expected:</b> <span data-t="ce4">Tab reaches every field and the button, in visual order.</span></span></li></ol></details>
+ <details name="tc"><summary><span data-t="cpo">Postconditions</span></summary><div class="tc-in" data-t="cpov">Delete the test submissions.</div></details>
+ <p class="tc-lbl" data-t="crn">Execution, run 1</p>
+ <details name="tc"><summary><span data-t="car">Actual result</span></summary><div class="tc-in" data-t="carv">Step 2 failed: the form rejects +54 9 11 2345-6789 with "Invalid number". Steps 1, 3 and 4 passed.</div></details>
+ <details name="tc"><summary><span data-t="cdf">Defect</span></summary><div class="tc-in" data-t="cdfv">BUG-087. Severity: high, customers in Argentina cannot send the form. Priority: high.</div></details>
+ </div></div>
 </div></section>
 
 <style>
@@ -199,6 +205,8 @@ r4:'Analista funcional',d4:'Análisis de especificaciones de terceros para las A
 r5:'Analista QA, líder informal del equipo en 2021',d5:'Pruebas de integración, regresión y performance de SAP Payment Engine, el módulo de pagos del core bancario. Verifiqué operaciones de home banking, mobile y cajeros, probé servicios con SOAP UI y trabajé con procesos batch en Control M.',
 r6:'Analista QA',d6:'Módulos SAP SD y MM y aplicaciones Fiori web y mobile, con casos de prueba automatizados en CBTA. Pruebas de performance con JMeter, validación de core bancario en Bantotal y soporte a auditorías internas y externas.',
 st:'Un caso de prueba que cualquiera del equipo puede ejecutar',sp:'Los bugs de localización se esconden en los formularios. Un teléfono válido en Buenos Aires se rechaza porque el campo se pensó para otro país. Así escribo ese chequeo, para que un desarrollador, un product owner o un tester nuevo lo lean igual.',
+cst:'Falló',
+cti:'El formulario de contacto valida teléfono, código postal y dirección de Argentina',
 cpr:'Prioridad',
 cprv:'Alta',
 cty:'Tipo',
@@ -215,12 +223,10 @@ cpc:'Precondiciones',
 cpcv:'La región "Argentina (es-AR)" está disponible. El usuario no inició sesión.',
 ctd:'Datos de prueba',
 ctdv:'Válidos: teléfono +54 9 11 2345-6789, código postal C1425 y 1425. Inválidos: teléfono 12-34, código postal 99999999.',
-cst:'Falló',
-cti:'El formulario de contacto valida teléfono, código postal y dirección de Argentina',
 csp:'Pasos y resultados esperados',
+cex:'Esperado:',
 cs1:'Elegir la región Argentina y abrir el formulario de contacto.',
 ce1:'El formulario se muestra en español de Argentina, con las etiquetas locales.',
-cex:'Esperado:',
 cs2:'Completar el formulario con los datos válidos y enviarlo.',
 ce2:'El formulario se envía y aparece la confirmación.',
 cs3:'Repetir con el teléfono y el código postal inválidos.',
@@ -229,11 +235,11 @@ cs4:'Completar y enviar el formulario usando solo el teclado.',
 ce4:'Con Tab se llega a todos los campos y al botón, en el orden visual.',
 cpo:'Postcondiciones',
 cpov:'Borrar los envíos de prueba.',
+crn:'Ejecución, corrida 1',
 car:'Resultado obtenido',
 carv:'El paso 2 falló: el formulario rechaza +54 9 11 2345-6789 con "Número inválido". Los pasos 1, 3 y 4 pasaron.',
 cdf:'Defecto',
 cdfv:'BUG-087. Severidad: alta, los clientes de Argentina no pueden enviar el formulario. Prioridad: alta.',
-crn:'Ejecución, corrida 1',
 tt:'Con qué trabajo',k1:'Testing',k1d:'Funcional, regresión, integración, punta a punta, exploratorio, localización, web y mobile.',
 k2:'APIs y datos',k2d:'Postman, SOAP UI, verificación de mensajes Kafka, Oracle SQL, MongoDB, JMeter.',
 k3:'Automatización',k3d:'Java con Selenium, TestNG, JUnit y page objects. Cucumber, Jenkins y Ansible.',
@@ -281,5 +287,6 @@ matchMedia('(prefers-color-scheme:dark)').addEventListener('change',run);
 new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 }
 </script>
+<script>document.querySelectorAll(".tc-acc details").forEach(d=>d.addEventListener("toggle",()=>{if(d.open)document.querySelectorAll(".tc-acc details[open]").forEach(o=>{if(o!==d)o.open=false})}))</script>
 </body>
 </html>
